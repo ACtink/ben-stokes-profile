@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ben Stokes – England All-Rounder</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #f9f2e7, #e7f0f9);
+      color: #333;
+      margin: 0; padding: 0;
+    }
+    header {
+      background: #00247d;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2.5em; }
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .profile-pic {
+      width: 200px;
+      border-radius: 50%;
+      border: 5px solid #00247d;
+      display: block;
+      margin: 20px auto;
+    }
+    .section {
+      background: white;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .stats-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    .stats-table th, .stats-table td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+    }
+    .stats-table th {
+      background: #00247d;
+      color: white;
+    }
+    .toggle-btn {
+      background: #ef476f;
+      color: white;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+    .bio {
+      display: none;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ben Stokes</h1>
+    <p>Captain, England Test Cricket & Talented All-Rounder</p>
+  </header>
+  <div class="container">
+    <img src="turn0image1" alt="Ben Stokes" class="profile-pic">
+    
+    <div class="section">
+      <button class="toggle-btn" onclick="toggleBio()">Show / Hide Bio</button>
+      <div class="bio" id="bio">
+        <p>Benjamin Andrew Stokes (born 4 June 1991 in Christchurch, New Zealand) is a celebrated English international cricketer and current England Test captain. He’s regarded as one of England’s greatest all-rounders :contentReference[oaicite:1]{index=1}. He was part of the team that won the 2019 Cricket World Cup and 2022 T20 World Cup :contentReference[oaicite:2]{index=2}. He's known for his aggressive playing style, instrumental in shaping England’s “Bazball” approach :contentReference[oaicite:3]{index=3}.</p>
+      </div>
+    </div>
+    
+    <div class="section">
+      <h2>Career Statistics</h2>
+      <table class="stats-table">
+        <thead>
+          <tr>
+            <th>Format</th>
+            <th>Matches</th>
+            <th>Runs</th>
+            <th>Bat Avg</th>
+            <th>100s/50s</th>
+            <th>Wickets</th>
+            <th>Bowling Avg</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Test</td>
+            <td>115</td>
+            <td>7,032</td>
+            <td>35.69</td>
+            <td>14 / 35</td>
+            <td>230</td>
+            <td>31.64</td>
+          </tr>
+          <tr>
+            <td>ODI</td>
+            <td>114</td>
+            <td>3,463</td>
+            <td>41.22</td>
+            <td>5 / 24</td>
+            <td>74</td>
+            <td>42.39</td>
+          </tr>
+          <tr>
+            <td>T20I</td>
+            <td>43</td>
+            <td>585</td>
+            <td>21.66</td>
+            <td>0 / 1</td>
+            <td>26</td>
+            <td>32.92</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top:10px; font-size:0.9em; color:#555;">Stats sourced from Wikipedia as of 2025 :contentReference[oaicite:4]{index=4}.</p>
+    </div>
+    
+    <div class="section">
+      <h2>Memorable Feat</h2>
+      <p>In a historic Test against India at Old Trafford, Ben Stokes became the first England captain to score a century and take a five-wicket haul in the same match—a milestone even Freddie Flintoff didn't achieve. With that performance, he surpassed 7,000 Test runs and 200 wickets—joining elite company with Sobers and Kallis :contentReference[oaicite:5]{index=5}.</p>
+    </div>
+  </div>
+  
+  <script>
+    function toggleBio() {
+      const bio = document.getElementById('bio');
+      bio.style.display = (bio.style.display === 'block') ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>
